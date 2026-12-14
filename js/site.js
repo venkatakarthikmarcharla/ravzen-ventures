@@ -62,6 +62,8 @@ function store(k, v) { try { if (v === undefined) return localStorage.getItem(k)
 document.addEventListener('DOMContentLoaded', () => {
   const page = document.body.dataset.page || '';
   document.body.insertAdjacentHTML('afterbegin', header(page));
+  const mainEl = document.querySelector('main'); if (mainEl) { mainEl.id = 'main'; mainEl.tabIndex = -1; }
+  document.body.insertAdjacentHTML('afterbegin', '<a class="skip" href="#main">Skip to content</a>');
   document.body.insertAdjacentHTML('beforeend', footer());
 
   // Header solid on scroll
