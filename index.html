@@ -1,341 +1,182 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ravzen Ventures LLP — Think Clearly. Build Boldly. Act with Integrity.</title>
-  <meta name="description"
-    content="Ravzen Ventures helps founders and growing businesses navigate strategy, fundraising readiness and investor connections — with honest advice and no empty promises. India · UAE · Singapore · USA.">
-  <meta property="og:title" content="Ravzen Ventures LLP — Think Clearly. Build Boldly. Act with Integrity.">
-  <meta property="og:description"
-    content="Every founder deserves an honest conversation before making their next big decision. Practical advisory and strategic connections across India, UAE, Singapore and the USA.">
-  <meta property="og:type" content="website">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600&family=IBM+Plex+Sans:wght@400;500;600&display=swap"
-    rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ravzen Ventures LLP — Global Capital &amp; Strategic Business Advisory</title>
+<meta name="description" content="Ravzen Ventures LLP — global capital and strategic business advisory connecting enterprises, institutional investors, family offices and strategic partners across India, the UAE, Singapore and the USA.">
+<link rel="canonical" href="https://www.ravzenventures.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ravzen Ventures LLP">
+<meta property="og:title" content="Ravzen Ventures LLP — Global Capital &amp; Strategic Business Advisory">
+<meta property="og:description" content="Ravzen Ventures LLP — global capital and strategic business advisory connecting enterprises, institutional investors, family offices and strategic partners across India, the UAE, Singapore and the USA.">
+<meta property="og:url" content="https://www.ravzenventures.com/">
+<meta property="og:image" content="https://www.ravzenventures.com/assets/og-image.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://www.ravzenventures.com/assets/og-image.jpg">
+<meta name="theme-color" content="#08211C">
+<link rel="icon" href="assets/ravzen-logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css?v=2">
+<script src="js/site.js?v=2" defer></script>
 </head>
-
 <body data-page="home">
+<main>
 
-  <div id="nav-mount"></div>
-
-  <!-- ===================== HERO ===================== -->
-  <header class="hero-v2">
-    <span class="hero-corner">India · UAE · Singapore · USA</span>
-    <div class="hero-visual" aria-hidden="true">
-      <!-- Symmetric diamond: India top, UAE right, Singapore bottom, USA left -->
-      <svg class="corridor-svg" viewBox="0 0 440 400" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <defs>
-          <filter id="hv-glow" x="-100%" y="-100%" width="400%" height="400%">
-            <feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
-          </filter>
-          <filter id="hv-gs" x="-150%" y="-150%" width="400%" height="400%">
-            <feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
-          </filter>
-          <!-- Node positions: India(220,55) UAE(370,195) Singapore(220,335) USA(70,195) -->
-          <path id="p-iu"  d="M220,68 C295,68 345,120 368,182"/>
-          <path id="p-ius" d="M220,68 C195,100 105,150 72,182"/>
-          <path id="p-us"  d="M368,208 C362,258 310,308 235,332"/>
-          <path id="p-us2" d="M72,208 C105,258 155,308 205,332"/>
-          <path id="p-iu-r"  d="M368,182 C345,120 295,68 220,68"/>
-          <path id="p-us-r"  d="M235,332 C310,308 362,258 368,208"/>
-          <path id="p-us2-r" d="M205,332 C155,308 105,258 72,208"/>
-        </defs>
-
-        <!-- Connection lines (draw on load) -->
-        <path class="hv-line" d="M220,68 C295,68 345,120 368,182"/>
-        <path class="hv-line" d="M220,68 C195,100 105,150 72,182" style="--hv-d:0.12s"/>
-        <path class="hv-line" d="M368,208 C362,258 310,308 235,332" style="--hv-d:0.24s"/>
-        <path class="hv-line" d="M72,208 C105,258 155,308 205,332" style="--hv-d:0.36s"/>
-        <path class="hv-line hv-line--dim" d="M220,68 C228,170 226,255 220,332" style="--hv-d:0.5s"/>
-        <path class="hv-line hv-line--dim" d="M72,195 C165,188 275,188 368,195" style="--hv-d:0.62s"/>
-
-        <!-- Flowing dots: India→UAE -->
-        <circle r="3.5" fill="#4A8CF0" filter="url(#hv-gs)">
-          <animateMotion dur="2.6s" repeatCount="indefinite" begin="0s"><mpath href="#p-iu"/></animateMotion>
-          <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.08;0.88;1" dur="2.6s" repeatCount="indefinite" begin="0s"/>
-        </circle>
-        <!-- India→USA -->
-        <circle r="3.5" fill="#4A8CF0" filter="url(#hv-gs)">
-          <animateMotion dur="3.0s" repeatCount="indefinite" begin="0.7s"><mpath href="#p-ius"/></animateMotion>
-          <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.08;0.88;1" dur="3.0s" repeatCount="indefinite" begin="0.7s"/>
-        </circle>
-        <!-- UAE→Singapore -->
-        <circle r="3" fill="#60A8FF" filter="url(#hv-gs)">
-          <animateMotion dur="2.4s" repeatCount="indefinite" begin="1.4s"><mpath href="#p-us"/></animateMotion>
-          <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.08;0.88;1" dur="2.4s" repeatCount="indefinite" begin="1.4s"/>
-        </circle>
-        <!-- USA→Singapore -->
-        <circle r="3" fill="#60A8FF" filter="url(#hv-gs)">
-          <animateMotion dur="2.7s" repeatCount="indefinite" begin="0.3s"><mpath href="#p-us2"/></animateMotion>
-          <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.08;0.88;1" dur="2.7s" repeatCount="indefinite" begin="0.3s"/>
-        </circle>
-        <!-- Reverse UAE→India -->
-        <circle r="2.5" fill="#2E6FD6" filter="url(#hv-gs)">
-          <animateMotion dur="2.6s" repeatCount="indefinite" begin="1.9s"><mpath href="#p-iu-r"/></animateMotion>
-          <animate attributeName="opacity" values="0;0.8;0.8;0" keyTimes="0;0.08;0.88;1" dur="2.6s" repeatCount="indefinite" begin="1.9s"/>
-        </circle>
-        <!-- Reverse Singapore→UAE -->
-        <circle r="2.5" fill="#2E6FD6" filter="url(#hv-gs)">
-          <animateMotion dur="2.4s" repeatCount="indefinite" begin="0.9s"><mpath href="#p-us-r"/></animateMotion>
-          <animate attributeName="opacity" values="0;0.8;0.8;0" keyTimes="0;0.08;0.88;1" dur="2.4s" repeatCount="indefinite" begin="0.9s"/>
-        </circle>
-        <!-- Reverse Singapore→USA -->
-        <circle r="2.5" fill="#2E6FD6" filter="url(#hv-gs)">
-          <animateMotion dur="2.7s" repeatCount="indefinite" begin="2.2s"><mpath href="#p-us2-r"/></animateMotion>
-          <animate attributeName="opacity" values="0;0.8;0.8;0" keyTimes="0;0.08;0.88;1" dur="2.7s" repeatCount="indefinite" begin="2.2s"/>
-        </circle>
-
-        <!-- India node (top) -->
-        <circle cx="220" cy="55" r="28" class="hv-ring" style="animation-delay:0s"/>
-        <circle cx="220" cy="55" r="14" fill="rgba(46,111,214,0.09)" stroke="#2E6FD6" stroke-width="1.2"/>
-        <circle cx="220" cy="55" r="5" fill="#4A8CF0" filter="url(#hv-glow)"/>
-        <text x="220" y="26" text-anchor="middle" class="hv-label">India</text>
-
-        <!-- UAE node (right) -->
-        <circle cx="370" cy="195" r="28" class="hv-ring" style="animation-delay:0.4s"/>
-        <circle cx="370" cy="195" r="14" fill="rgba(46,111,214,0.09)" stroke="#2E6FD6" stroke-width="1.2"/>
-        <circle cx="370" cy="195" r="5" fill="#4A8CF0" filter="url(#hv-glow)"/>
-        <text x="370" y="224" text-anchor="middle" class="hv-label">UAE</text>
-
-        <!-- Singapore node (bottom) -->
-        <circle cx="220" cy="335" r="28" class="hv-ring" style="animation-delay:0.8s"/>
-        <circle cx="220" cy="335" r="14" fill="rgba(46,111,214,0.09)" stroke="#2E6FD6" stroke-width="1.2"/>
-        <circle cx="220" cy="335" r="5" fill="#4A8CF0" filter="url(#hv-glow)"/>
-        <text x="220" y="367" text-anchor="middle" class="hv-label">Singapore</text>
-
-        <!-- USA node (left) -->
-        <circle cx="70" cy="195" r="28" class="hv-ring" style="animation-delay:1.2s"/>
-        <circle cx="70" cy="195" r="14" fill="rgba(46,111,214,0.09)" stroke="#2E6FD6" stroke-width="1.2"/>
-        <circle cx="70" cy="195" r="5" fill="#4A8CF0" filter="url(#hv-glow)"/>
-        <text x="70" y="224" text-anchor="middle" class="hv-label">USA</text>
-
-        <!-- Rising growth trend line -->
-        <polyline class="hv-trend" points="20,390 70,376 130,358 195,336 255,312 315,284 370,256 420,232 440,220"/>
-
-        <!-- Background grid dots -->
-        <g opacity="0.16">
-          <circle cx="150" cy="108" r="1.5" fill="#2E6FD6"/><circle cx="195" cy="90" r="1.5" fill="#2E6FD6"/>
-          <circle cx="290" cy="90" r="1.5" fill="#2E6FD6"/><circle cx="335" cy="118" r="1.5" fill="#2E6FD6"/>
-          <circle cx="140" cy="295" r="1.5" fill="#2E6FD6"/><circle cx="185" cy="275" r="1.5" fill="#2E6FD6"/>
-          <circle cx="300" cy="272" r="1.5" fill="#2E6FD6"/><circle cx="340" cy="290" r="1.5" fill="#2E6FD6"/>
-          <circle cx="218" cy="185" r="1" fill="#2E6FD6"/><circle cx="280" cy="155" r="1" fill="#2E6FD6"/>
-          <circle cx="165" cy="245" r="1" fill="#2E6FD6"/><circle cx="320" cy="238" r="1" fill="#2E6FD6"/>
-        </g>
-      </svg>
-    </div>
-    <div class="wrap">
-      <div class="eyebrow" data-reveal>Founder-first advisory &amp; strategic connections</div>
-      <h1 class="hero-nvd">
-        <span class="nvd-word nvd-w1">Think Clearly.</span>
-        <span class="nvd-word hero-accent nvd-w2">Build Boldly.</span>
-        <span class="nvd-word nvd-w3">Act with Integrity.</span>
-      </h1>
-      <p class="hero-sub" data-reveal>Every founder deserves an honest conversation before making their next big decision. We help ambitious founders and growing businesses navigate strategy, fundraising readiness and investor connections — with clear advice and no empty promises.</p>
-      <div class="hero-cta hero-cta--paths" data-reveal>
-        <a href="for-founders.html" class="btn btn-path">I'm Building a Startup</a>
-        <a href="submit-a-project.html" class="btn btn-path">I'm Exploring Fundraising</a>
-        <a href="for-investors.html" class="btn btn-path btn-path--accent">I'm an Investor</a>
-        <a href="contact.html" class="btn btn-path">I Have a Business Opportunity</a>
-      </div>
-      <div class="hero-stats" data-reveal>
-        <div class="hstat">
-          <strong>4 markets</strong>
-          <span>India, UAE, Singapore, USA</span>
-        </div>
-        <div class="hstat">
-          <strong>Honest always</strong>
-          <span>realistic feedback, even when not investor-ready</span>
-        </div>
-        <div class="hstat">
-          <strong>NDA first</strong>
-          <span>every conversation is confidential</span>
-        </div>
-        <div class="hstat">
-          <strong>No guarantees</strong>
-          <span>preparation, perspective and disciplined execution</span>
+<!-- HERO -->
+<section class="hero grid-bg">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <span class="eyebrow">Ravzen Ventures LLP · Global Capital &amp; Strategic Business Advisory</span>
+        <h1 class="display">
+          <span class="line"><span>Think clearly.</span></span>
+          <span class="line"><span><em class="gold-text">Build boldly.</em></span></span>
+          <span class="line"><span>Act with integrity.</span></span>
+        </h1>
+        <p class="lead">Connecting enterprises, capital providers and strategic partners across international markets to enable sustainable growth and long-term enterprise value. We work with established industrial houses, institutional investors, family offices, international brand owners and large project promoters — alongside high-potential startups.</p>
+        <div class="hero-paths">
+          <a href="submit-a-project.html">I'm an enterprise or project promoter <span>→</span></a>
+          <a href="for-investors.html">I'm an institutional investor or family office <span>→</span></a>
+          <a href="contact.html">I'm an international brand owner <span>→</span></a>
+          <a href="for-founders.html">I'm building a startup <span>→</span></a>
         </div>
       </div>
-    </div>
-  </header>
-
-  <!-- ===================== FOUR SERVICE PILLARS ===================== -->
-  <section class="band-dark">
-    <div class="wrap">
-      <div class="eyebrow text-accent" data-reveal>What we do</div>
-      <h2 data-reveal style="margin:14px 0 40px;max-width:30ch;">Four areas where we can make a practical difference.</h2>
-      <div class="nvd-grid nvd-grid--4">
-        <div class="nvd-card" data-reveal>
-          <div class="nvd-num">01</div>
-          <h3>Startup Advisory</h3>
-          <p class="nvd-sub">Business models, strategy, positioning and growth planning.</p>
-          <ul>
-            <li>Assess your business model for market fit and scalability</li>
-            <li>Clarify your positioning and competitive advantage</li>
-            <li>Build a realistic growth and execution plan</li>
-            <li>Prepare you for the next stage — fundraise, partnership or expansion</li>
-          </ul>
-        </div>
-        <div class="nvd-card" data-reveal>
-          <div class="nvd-num">02</div>
-          <h3>Fundraising Readiness</h3>
-          <p class="nvd-sub">Pitch decks, financial narratives, investor materials and due diligence preparation.</p>
-          <ul>
-            <li>Build a compelling, honest pitch deck and financial model</li>
-            <li>Prepare your data room and due diligence documents</li>
-            <li>Understand what investors will ask — and what they will find</li>
-            <li>Set realistic expectations about timelines and terms</li>
-          </ul>
-        </div>
-        <div class="nvd-card" data-reveal>
-          <div class="nvd-num">03</div>
-          <h3>Investor &amp; Strategic Connections</h3>
-          <p class="nvd-sub">Relevant introductions and transaction support where there is a genuine fit.</p>
-          <ul>
-            <li>Introductions to investors where your business is a real match</li>
-            <li>Cross-border opportunities across India, UAE, Singapore and the USA</li>
-            <li>Support through term sheets and negotiation</li>
-            <li>No introductions made without your knowledge and consent</li>
-          </ul>
-        </div>
-        <div class="nvd-card" data-reveal>
-          <div class="nvd-num">04</div>
-          <h3>Business &amp; Deal Advisory</h3>
-          <p class="nvd-sub">Strategic partnerships, acquisitions and cross-border opportunities.</p>
-          <ul>
-            <li>Identify partnership and acquisition opportunities with clear rationale</li>
-            <li>Structure deals that work across different regulatory environments</li>
-            <li>Navigate import, export and trade finance requirements</li>
-            <li>Support execution through to a clear outcome</li>
-          </ul>
-        </div>
+      <div class="hero-visual" aria-hidden="true">
+        <svg viewBox="0 0 500 500">
+          <defs>
+            <linearGradient id="hg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#EFDDB5"/><stop offset=".5" stop-color="#D8B46E"/><stop offset="1" stop-color="#9C7230"/></linearGradient>
+            <radialGradient id="hglow"><stop offset="0" stop-color="#D8B46E" stop-opacity=".35"/><stop offset="1" stop-color="#D8B46E" stop-opacity="0"/></radialGradient>
+          </defs>
+          <circle cx="250" cy="250" r="170" fill="url(#hglow)"/>
+          <g class="orbit"><circle cx="250" cy="250" r="225" fill="none" stroke="#D8B46E" stroke-opacity=".18" class="dash"/>
+            <circle cx="250" cy="25" r="3" fill="#D8B46E"/><circle cx="475" cy="250" r="2" fill="#EFDDB5"/></g>
+          <g class="orbit orbit--rev"><circle cx="250" cy="250" r="180" fill="none" stroke="#D8B46E" stroke-opacity=".28"/>
+            <circle cx="70" cy="250" r="2.5" fill="#D8B46E"/><circle cx="250" cy="430" r="2" fill="#EFDDB5"/></g>
+          <rect x="150" y="150" width="200" height="200" fill="#08211C" stroke="url(#hg)" stroke-width="1.5"/>
+          <rect x="160" y="160" width="180" height="180" fill="none" stroke="#D8B46E" stroke-opacity=".35" stroke-width=".7"/>
+          <path d="M186 205h36c15 0 24 8 24 21 0 10-5.5 17-14.5 20L247 295h-16l-14-31.5h-17.5V295H186z M200 217.5v19h20c6.7 0 10.4-3.7 10.4-9.5s-3.7-9.5-10.4-9.5z" fill="#F3EEE3"/>
+          <path d="M252 205h62v11l-41 67h41v12h-63v-11l41-67h-40z" fill="url(#hg)"/>
+          <!-- corridor nodes -->
+          <g font-family="Manrope, sans-serif" font-size="11" font-weight="700" letter-spacing="2.5" fill="#EFDDB5">
+            <circle class="pulse" cx="250" cy="70" r="5" fill="#D8B46E"/><text x="262" y="66">UAE</text>
+            <circle class="pulse" cx="430" cy="250" r="5" fill="#D8B46E" style="animation-delay:.7s"/><text x="398" y="236">SG</text>
+            <circle class="pulse" cx="250" cy="430" r="5" fill="#D8B46E" style="animation-delay:1.4s"/><text x="262" y="448">USA</text>
+            <circle class="pulse" cx="70" cy="250" r="5" fill="#D8B46E" style="animation-delay:2.1s"/><text x="40" y="236">IN</text>
+          </g>
+        </svg>
       </div>
-      <p style="margin-top:36px;" data-reveal>
-        <a href="what-we-do.html" class="text-link">See how we work</a>
-      </p>
     </div>
-  </section>
-
-  <!-- ===================== IMAGE BAND ===================== -->
-  <div class="image-band image-band--dubai" data-reveal>
-    <div class="cap">Dubai · India · Singapore · USA — the corridor we work every day</div>
   </div>
-
-  <!-- ===================== SECTOR FOCUS ===================== -->
-  <section class="band-dark">
+  <div class="hero-stats">
     <div class="wrap">
-      <div class="bignum-head">
-        <div>
-          <div class="eyebrow text-accent" data-reveal>Sector focus</div>
-          <h2 data-reveal style="margin-top:12px;">Depth in a defined set of sectors.</h2>
-        </div>
-        <a href="what-we-do.html" class="text-link" data-reveal>Services</a>
-      </div>
-      <div class="bignum">
-        <div class="row" data-reveal><span class="n">01</span><span class="name">Real estate &amp; construction</span><span class="tag">Development &amp; structured debt</span></div>
-        <div class="row" data-reveal><span class="n">02</span><span class="name">Infrastructure &amp; logistics</span><span class="tag">Project finance &amp; debt</span></div>
-        <div class="row" data-reveal><span class="n">03</span><span class="name">Manufacturing</span><span class="tag">Growth &amp; expansion capital</span></div>
-        <div class="row" data-reveal><span class="n">04</span><span class="name">Agri &amp; agroprocessing</span><span class="tag">Trade &amp; term financing</span></div>
-        <div class="row" data-reveal><span class="n">05</span><span class="name">Healthcare &amp; pharma</span><span class="tag">Project &amp; working capital</span></div>
-        <div class="row" data-reveal><span class="n">06</span><span class="name">Energy</span><span class="tag">Project finance</span></div>
-        <div class="row" data-reveal><span class="n">07</span><span class="name">Trade &amp; export</span><span class="tag">Working capital lines</span></div>
-        <div class="row" data-reveal><span class="n">08</span><span class="name">Technology &amp; services</span><span class="tag">Venture &amp; growth rounds</span></div>
-      </div>
+      <div class="s"><b>4 markets</b><span>India, UAE, Singapore, USA</span></div>
+      <div class="s"><b>Enterprise to startup</b><span>Industrial houses, promoters, brands and founders</span></div>
+      <div class="s"><b>NDA first</b><span>Every conversation is confidential</span></div>
+      <div class="s"><b>No guarantees</b><span>Preparation, perspective and disciplined execution</span></div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- ===================== THE CORRIDOR ===================== -->
-  <section class="corridor-band">
-    <div class="wrap">
-      <div class="section-head">
-        <div class="section-tag" data-reveal>The corridor</div>
-        <h2 data-reveal>Four markets, one route for capital to travel.</h2>
-        <p class="section-lede" data-reveal>India originates a disproportionate share of investable projects. The UAE,
-          Singapore and the US hold a disproportionate share of the capital looking for them. We work the route between.
-        </p>
-      </div>
-      <div class="corridor-line">
-        <div class="corridor-node" data-reveal>
-          <div class="corridor-dot"></div>
-          <h3>India</h3>
-          <p>Project origination, promoter relationships, on-ground diligence.</p>
-        </div>
-        <div class="corridor-node" data-reveal>
-          <div class="corridor-dot"></div>
-          <h3>UAE</h3>
-          <p>Family offices, private capital, trade and structuring hub.</p>
-        </div>
-        <div class="corridor-node" data-reveal>
-          <div class="corridor-dot"></div>
-          <h3>Singapore</h3>
-          <p>Funds, holding structures, gateway to Southeast Asian capital.</p>
-        </div>
-        <div class="corridor-node" data-reveal>
-          <div class="corridor-dot"></div>
-          <h3>USA</h3>
-          <p>Institutional investors, strategic capital, venture and PE.</p>
-        </div>
-      </div>
+<!-- WHAT WE DO -->
+<section class="sec">
+  <div class="wrap">
+    <div class="sec-head">
+      <div data-r><span class="eyebrow">What we do</span><h2 class="h2">Four areas where we make a <em>practical</em> difference.</h2></div>
+      <p class="lead" data-r style="--d:.1s">From the first strategy conversation to a signed term sheet — one accountable advisor, plain language, and a clear next step at every stage.</p>
     </div>
-  </section>
-
-  <!-- ===================== APPROACH SNAPSHOT ===================== -->
-  <section class="band-dark">
-    <div class="wrap">
-      <div class="eyebrow text-accent" data-reveal>How we engage</div>
-      <h2 data-reveal style="margin:14px 0 40px;max-width:28ch;">A transparent process — so you always know where you stand.</h2>
-      <div class="approach-steps">
-        <div class="approach-step" data-reveal>
-          <div class="step-n">01</div>
-          <div><h3>Discover</h3><p>Understand your business, goals and current challenge — honestly and without obligation.</p></div>
-        </div>
-        <div class="approach-step" data-reveal>
-          <div class="step-n">02</div>
-          <div><h3>Assess</h3><p>Identify gaps, risks, strengths and realistic opportunities — including what we cannot help with.</p></div>
-        </div>
-        <div class="approach-step" data-reveal>
-          <div class="step-n">03</div>
-          <div><h3>Plan</h3><p>Agree the scope, deliverables, timeline, responsibilities and fees before any work begins.</p></div>
-        </div>
-        <div class="approach-step" data-reveal>
-          <div class="step-n">04</div>
-          <div><h3>Execute</h3><p>Work on agreed priorities and provide clear progress updates throughout.</p></div>
-        </div>
-        <div class="approach-step" data-reveal>
-          <div class="step-n">05</div>
-          <div><h3>Review</h3><p>Review outcomes together and decide on sensible next steps — no lock-in beyond what was agreed.</p></div>
-        </div>
-      </div>
-      <p style="margin-top:36px;" data-reveal>
-        <a href="our-approach.html" class="text-link">Read more about how we work</a>
-      </p>
+    <div class="bento">
+      <div data-r><span class="num">01</span><h3>Startup Advisory</h3><p>Business models, strategy, positioning and growth planning.</p>
+        <ul class="ticks"><li>Assess your business model for market fit and scalability</li><li>Clarify your positioning and competitive advantage</li><li>Build a realistic growth and execution plan</li><li>Prepare for the next stage — fundraise, partnership or expansion</li></ul></div>
+      <div data-r style="--d:.1s"><span class="num">02</span><h3>Fundraising Readiness</h3><p>Pitch decks, financial narratives, investor materials and due diligence preparation.</p>
+        <ul class="ticks"><li>Build a compelling, honest pitch deck and financial model</li><li>Prepare your data room and due diligence documents</li><li>Understand what investors will ask — and what they will find</li><li>Set realistic expectations about timelines and terms</li></ul></div>
+      <div data-r><span class="num">03</span><h3>Investor &amp; Strategic Connections</h3><p>Relevant introductions and transaction support where there is a genuine fit.</p>
+        <ul class="ticks"><li>Introductions to investors where your business is a real match</li><li>Cross-border opportunities across India, UAE, Singapore and the USA</li><li>Support through term sheets and negotiation</li><li>No introductions made without your knowledge and consent</li></ul></div>
+      <div data-r style="--d:.1s"><span class="num">04</span><h3>Business &amp; Deal Advisory</h3><p>Strategic partnerships, acquisitions and cross-border opportunities.</p>
+        <ul class="ticks"><li>Identify partnership and acquisition opportunities with clear rationale</li><li>Structure deals that work across different regulatory environments</li><li>Navigate import, export and trade finance requirements</li><li>Support execution through to a clear outcome</li></ul></div>
     </div>
-  </section>
+    <div class="mt-m" data-r><a class="link-arrow" href="our-approach.html">See how we work →</a></div>
+  </div>
+</section>
 
-  <!-- ===================== CTA ===================== -->
-  <section class="cta-band">
-    <div class="wrap">
-      <h2 data-reveal>Not sure what your next move should be?<br>Let's work it out.</h2>
-      <p data-reveal>Every conversation starts under NDA. Tell us where you are and what you're trying to achieve — we'll give you an honest answer about whether we can help.</p>
-      <div class="hero-cta hero-cta--paths" data-reveal>
-        <a href="for-founders.html" class="btn btn-primary">I'm Building a Startup</a>
-        <a href="for-investors.html" class="btn btn-ghost">I'm an Investor</a>
-        <a href="contact.html" class="btn btn-ghost">Start a Conversation</a>
-      </div>
+<div class="marquee" aria-label="Markets"><div class="marquee-track">
+  <span>Dubai</span><span>India</span><span>Singapore</span><span>USA</span><span>The corridor we work every day</span>
+  <span>Dubai</span><span>India</span><span>Singapore</span><span>USA</span><span>The corridor we work every day</span>
+</div></div>
+
+<!-- SECTORS -->
+<section class="sec sec--cream">
+  <div class="wrap">
+    <div class="sec-head">
+      <div data-r><span class="eyebrow">Sector focus</span><h2 class="h2">Depth in a defined set of sectors.</h2></div>
+      <p class="lead" data-r>Where we've built the relationships, the diligence experience and the investor appetite to move quickly.</p>
     </div>
-  </section>
+    <div class="rows" data-r>
+      <a class="row" href="what-we-do.html"><span class="n">01</span><span class="t">Real estate &amp; construction</span><span class="d">Development &amp; structured debt</span><span class="a">→</span></a>
+      <a class="row" href="what-we-do.html"><span class="n">02</span><span class="t">Infrastructure &amp; logistics</span><span class="d">Project finance &amp; debt</span><span class="a">→</span></a>
+      <a class="row" href="what-we-do.html"><span class="n">03</span><span class="t">Manufacturing</span><span class="d">Growth &amp; expansion capital</span><span class="a">→</span></a>
+      <a class="row" href="agri-supply.html"><span class="n">04</span><span class="t">Agri &amp; agroprocessing</span><span class="d">Trade &amp; term financing</span><span class="a">→</span></a>
+      <a class="row" href="what-we-do.html"><span class="n">05</span><span class="t">Healthcare &amp; pharma</span><span class="d">Project &amp; working capital</span><span class="a">→</span></a>
+      <a class="row" href="what-we-do.html"><span class="n">06</span><span class="t">Energy</span><span class="d">Project finance</span><span class="a">→</span></a>
+      <a class="row" href="import-export.html"><span class="n">07</span><span class="t">Trade &amp; export</span><span class="d">Working capital lines</span><span class="a">→</span></a>
+      <a class="row" href="what-we-do.html"><span class="n">08</span><span class="t">Technology &amp; services</span><span class="d">Venture &amp; growth rounds</span><span class="a">→</span></a>
+    </div>
+  </div>
+</section>
 
-  <div id="footer-mount"></div>
+<div class="photo-band" role="img" aria-label="Dubai skyline"><div class="cap"><div class="wrap"><p>India · UAE · Singapore · USA — one corridor, one accountable advisor.</p></div></div></div>
 
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
-  <script src="js/components.js"></script>
-  <script src="js/main.js"></script>
+<!-- CORRIDOR -->
+<section class="sec sec--cream">
+  <div class="wrap" style="position:relative">
+    <div class="sec-head">
+      <div data-r><span class="eyebrow">The corridor</span><h2 class="h2">Four markets, <em class="gold-text">one route</em> for capital to travel.</h2></div>
+      <p class="lead" data-r>India originates a disproportionate share of investable projects. The UAE, Singapore and the US hold a disproportionate share of the capital looking for them. We work the route between.</p>
+    </div>
+    <div class="markets" data-r>
+      <div><span class="code">01 — IN</span><h3>India</h3><p>Project origination, promoter relationships, on-ground diligence.</p><p class="role">Origination</p></div>
+      <div><span class="code">02 — AE</span><h3>UAE</h3><p>Family offices, private capital, trade and structuring hub.</p><p class="role">Private capital</p></div>
+      <div><span class="code">03 — SG</span><h3>Singapore</h3><p>Funds, holding structures, gateway to Southeast Asian capital.</p><p class="role">Funds &amp; structures</p></div>
+      <div><span class="code">04 — US</span><h3>USA</h3><p>Institutional investors, strategic capital, venture and PE.</p><p class="role">Institutional</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="sec">
+  <div class="wrap">
+    <div class="sec-head">
+      <div data-r><span class="eyebrow">How we engage</span><h2 class="h2">A transparent process — so you always know where you stand.</h2></div>
+      <p class="lead" data-r>Five stages. Agreed in writing. No lock-in beyond what was agreed.</p>
+    </div>
+    <div class="steps" style="--n:5">
+      <div class="st" data-r><div class="dot">1</div><div><h3>Discover</h3><p>Understand your business, goals and current challenge — honestly and without obligation.</p></div></div>
+      <div class="st" data-r style="--d:.08s"><div class="dot">2</div><div><h3>Assess</h3><p>Identify gaps, risks, strengths and realistic opportunities — including what we cannot help with.</p></div></div>
+      <div class="st" data-r style="--d:.16s"><div class="dot">3</div><div><h3>Plan</h3><p>Agree the scope, deliverables, timeline, responsibilities and fees before any work begins.</p></div></div>
+      <div class="st" data-r style="--d:.24s"><div class="dot">4</div><div><h3>Execute</h3><p>Work on agreed priorities and provide clear progress updates throughout.</p></div></div>
+      <div class="st" data-r style="--d:.32s"><div class="dot">5</div><div><h3>Review</h3><p>Review outcomes together and decide on sensible next steps — no lock-in beyond what was agreed.</p></div></div>
+    </div>
+    <div class="mt-m" data-r><a class="link-arrow" href="our-approach.html">Read more about how we work →</a></div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta">
+  <div class="ring" style="width:560px;height:560px"></div><div class="ring" style="width:880px;height:880px"></div><div class="ring" style="width:1200px;height:1200px"></div>
+  <div class="wrap">
+    <span class="eyebrow" style="color:var(--gold-400)">Every conversation starts under NDA</span>
+    <h2 class="h1">Not sure what your next move should be? <em class="gold-text">Let's work it out.</em></h2>
+    <p class="lead">Tell us where you are and what you're trying to achieve — we'll give you an honest answer about whether we can help.</p>
+    <div class="btn-row dark" style="background:none">
+      <a class="btn btn--gold" href="contact.html">Start a conversation <span class="arr">→</span></a>
+      <a class="btn btn--line" href="for-founders.html">I'm building a startup</a>
+      <a class="btn btn--line" href="for-investors.html">I'm an investor</a>
+    </div>
+  </div>
+</section>
+
+</main>
 </body>
-
 </html>

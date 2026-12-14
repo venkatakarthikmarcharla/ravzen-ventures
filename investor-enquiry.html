@@ -1,89 +1,47 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Investor Enquiry — Ravzen Ventures LLP</title>
-<meta name="description" content="Tell us your mandate and we'll match you to a sourced, pre-diligenced pipeline across the corridor.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<meta property="og:title" content="Investor Enquiry — Ravzen Ventures LLP">
-<meta property="og:description" content="Tell us your mandate and we'll match you to a sourced, pre-diligenced pipeline across the corridor.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Investor Enquiry — Ravzen Ventures</title>
+<meta name="description" content="Share your investment mandate for a pre-diligenced pipeline.">
+<link rel="canonical" href="https://www.ravzenventures.com/investor-enquiry.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Ravzen Ventures LLP">
+<meta property="og:title" content="Investor Enquiry — Ravzen Ventures">
+<meta property="og:description" content="Share your investment mandate for a pre-diligenced pipeline.">
+<meta property="og:url" content="https://www.ravzenventures.com/investor-enquiry.html">
+<meta property="og:image" content="https://www.ravzenventures.com/assets/og-image.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="css/styles.css">
+<meta name="twitter:image" content="https://www.ravzenventures.com/assets/og-image.jpg">
+<meta name="theme-color" content="#08211C">
+<link rel="icon" href="assets/ravzen-logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css?v=2">
+<script src="js/site.js?v=2" defer></script>
 </head>
-<body data-page="investor">
-
-<div id="nav-mount"></div>
-
-<header class="page-hero">
-  <div class="wrap">
-    <div class="kicker" data-reveal>For investors</div>
-    <h1 data-reveal>Investor enquiry.</h1>
-    <p data-reveal>Describe your mandate and we'll match you to a sourced, pre-diligenced pipeline — not a mass-forwarded deal list.</p>
-  </div>
-</header>
-
-<section class="section-light">
-  <div class="wrap">
-    <div class="form-wrap">
-      <div class="form-aside" data-reveal>
-        <div class="block"><h3>What you get</h3><p>Deals that fit your stated mandate, each one we've diligenced ourselves before it reaches you.</p></div>
-        <div class="block"><div class="label">Prefer email?</div><a href="mailto:contact@ravzenventures.com">contact@ravzenventures.com</a></div>
-        <div class="block"><div class="label">Discretion</div><p>Your mandate and identity are never shared without your consent.</p></div>
-      </div>
-
-      <form data-reveal data-mailto="Investor Enquiry via ravzenventures.com" novalidate>
-        <div class="field row2">
-          <div><label for="name">Contact name</label><input type="text" id="name" name="name" required></div>
-          <div><label for="org">Organisation</label><input type="text" id="org" name="org" required></div>
-        </div>
-        <div class="field row2">
-          <div><label for="email">Email</label><input type="email" id="email" name="email" required></div>
-          <div>
-            <label for="type">Investor type</label>
-            <select id="type" name="type">
-              <option>Family office</option><option>Private equity / VC fund</option>
-              <option>Institutional lender</option><option>Strategic investor</option>
-              <option>NRI / diaspora capital</option><option>Other</option>
-            </select>
-          </div>
-        </div>
-        <div class="field row2">
-          <div><label for="ticket">Typical ticket size</label><input type="text" id="ticket" name="ticket" placeholder="e.g. $2M–$25M"></div>
-          <div>
-            <label for="instrument">Instrument appetite</label>
-            <select id="instrument" name="instrument">
-              <option>Equity</option><option>Debt</option><option>Hybrid</option><option>Flexible</option>
-            </select>
-          </div>
-        </div>
-        <div class="field row2">
-          <div><label for="sectors">Preferred sectors</label><input type="text" id="sectors" name="sectors" placeholder="e.g. pharma, infrastructure"></div>
-          <div><label for="geo">Preferred geography</label><input type="text" id="geo" name="geo" placeholder="India, UAE, Singapore, USA"></div>
-        </div>
-        <div class="field">
-          <label for="accreditation">Accreditation status</label>
-          <select id="accreditation" name="accreditation">
-            <option>Accredited / professional investor</option><option>Institutional</option><option>Prefer to discuss</option>
-          </select>
-        </div>
-        <div class="field"><label for="notes">Anything else about your mandate</label><textarea id="notes" name="notes"></textarea></div>
-        <label class="consent"><input type="checkbox" required> I consent to Ravzen Ventures contacting me about relevant opportunities. See the <a href="privacy-policy.html" style="color:var(--brass);">Privacy Policy</a>.</label>
-        <button type="submit" class="btn btn-primary">Submit enquiry</button>
-      </form>
-    </div>
-  </div>
-</section>
-
-<div id="footer-mount"></div>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
-<script src="js/components.js"></script>
-<script src="js/main.js"></script>
+<body data-page="investor-enquiry">
+<main>
+<section class="phero dark grid-bg"><svg class="phero-mark" viewBox="0 0 48 48" aria-hidden="true"><rect x="1" y="1" width="46" height="46" fill="none" stroke="#D8B46E" stroke-width=".5"/><path d="M11 15h8.6c3.6 0 5.8 2 5.8 5.1 0 2.4-1.3 4.1-3.5 4.8L26 33h-3.9l-3.4-7.6h-4.2V33H11z M14.5 18v4.6h4.8c1.6 0 2.5-.9 2.5-2.3s-.9-2.3-2.5-2.3z" fill="#F3EEE3"/><path d="M25.5 15H38v2.6L29.6 30H38v3H25.2v-2.6L33.6 18h-8.1z" fill="#D8B46E"/></svg><div class="wrap">
+  <div class="crumbs"><a href="index.html">Home</a><span>/</span><span>Investor Enquiry</span></div>
+  <span class="eyebrow">For investors</span>
+  <h1 class="h1">Investor <em class="gold-text">enquiry.</em></h1>
+  <p class="lead">Describe your mandate and we'll match you to a sourced, pre-diligenced pipeline — not a mass-forwarded deal list.</p>
+  
+</div></section><section class="sec sec--cream"><div class="wrap" style="position:relative"><div class="split split--wide"><div class="sticky" data-r><div class="panel panel--green dark"><h3 class="h3">What you get</h3><p class="muted mt-s">Deals that fit your stated mandate, each one we've diligenced ourselves before it reaches you.</p>
+      <div class="aside-list mt-m"><div><p class="k">Prefer email?</p><a class="v" href="mailto:contact@ravzenventures.com">contact@ravzenventures.com</a></div><div><p class="k">Discretion</p><p class="muted">Your mandate and identity are never shared without your consent.</p></div></div></div></div>
+    <div class="panel" data-r><form class="form" data-mail="Investor enquiry">
+      <div class="field"><label for="i-name">Contact name</label><input id="i-name" name="Contact name" type="text" required placeholder=""></div><div class="field"><label for="i-org">Organisation</label><input id="i-org" name="Organisation" type="text" placeholder=""></div><div class="field full"><label for="i-email">Email</label><input id="i-email" name="Email" type="email" required placeholder=""></div>
+      <div class="field"><label for="i-type">Investor type</label><select id="i-type" name="Investor type"><option value="">Select…</option><option>Family office</option><option>Private equity / VC fund</option><option>Institutional lender</option><option>Strategic investor</option><option>NRI / diaspora capital</option><option>Other</option></select></div>
+      <div class="field"><label for="i-ticket">Typical ticket size</label><input id="i-ticket" name="Typical ticket size" type="text" placeholder="e.g. USD 2–10M"></div>
+      <div class="field full"><span class="lbl">Instrument appetite</span><div class="radios"><label><input type="radio" name="Instrument appetite" value="Equity"> Equity</label><label><input type="radio" name="Instrument appetite" value="Debt"> Debt</label><label><input type="radio" name="Instrument appetite" value="Hybrid"> Hybrid</label><label><input type="radio" name="Instrument appetite" value="Flexible"> Flexible</label></div></div>
+      <div class="field"><label for="i-sec">Preferred sectors</label><input id="i-sec" name="Preferred sectors" type="text" placeholder=""></div><div class="field"><label for="i-geo">Preferred geography</label><input id="i-geo" name="Preferred geography" type="text" placeholder=""></div>
+      <div class="field full"><label for="i-acc">Accreditation status</label><select id="i-acc" name="Accreditation status"><option value="">Select…</option><option>Accredited / professional investor</option><option>Institutional</option><option>Prefer to discuss</option></select></div>
+      <div class="field full"><label for="i-more">Anything else about your mandate</label><textarea id="i-more" name="Anything else about your mandate" placeholder=""></textarea></div>
+      <label class="consent full"><input type="checkbox" name="consent" required> <span>I consent to Ravzen Ventures contacting me about relevant opportunities. See the <a href="privacy-policy.html">Privacy Policy</a>.</span></label>
+      <div class="full"><button class="btn btn--green" type="submit">Submit enquiry <span class="arr">→</span></button></div></form></div></div></div></section>
+</main>
 </body>
 </html>
